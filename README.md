@@ -2,7 +2,7 @@
 <h3 align="left">Computer Engineering @ Purdue University</h3>
 
 <h3 align="left">📖 𝙰𝚋𝚘𝚞𝚝 𝙼𝚎
-```
+`
 class RafnixG:
 
     def __init__(self):
@@ -32,7 +32,7 @@ if __name__ == '__main__':
     me = RafnixG()
     print(me)
 
-```
+`
 <h3 align="left"> 📫 How to reach me **stephanieachau@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
