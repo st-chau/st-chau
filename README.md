@@ -1,6 +1,4 @@
 <h1 align="left">Hi 👋, I'm Stephanie Chau</h1>
-<h3 align="left">Computer Engineering @ Purdue University</h3>
-
 <h3 align="left">📖 𝙰𝚋𝚘𝚞𝚝 𝙼𝚎:</h3>
 
 ```python
