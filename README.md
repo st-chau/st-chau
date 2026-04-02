@@ -1,7 +1,7 @@
-<h1 align="center">Hi 👋, I'm Stephanie Chau</h1>
-<h3 align="center">Computer Engineering @ Purdue University</h3>
+<h1 align="left">Hi 👋, I'm Stephanie Chau</h1>
+<h3 align="left">Computer Engineering @ Purdue University</h3>
 
-<h3 align="center"> 📫 How to reach me **stephanieachau@gmail.com**
+<h3 align="left"> 📫 How to reach me **stephanieachau@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
